@@ -15,7 +15,7 @@ We can join or host a new game. Every not started game is visible on the main pa
 To host a new game click on the **"Create Game"** button in main menu. Then you will see the dialog with game settings. You can assign a specific room ID and the amount of game cards that will take part in the play. Then from the game card package list select this one that suits you. Each package has the number in the top right corner that indicates how many cards it contains. 
 
 <div style="display:flex;">
-<img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/MainPage.jpg">
+
 <img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/GameCreation1.jpg">
 <img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/GameCreation2.jpg">
 </div>
@@ -33,7 +33,6 @@ other team until they finish their moves. But if your teammates click on the bla
 
 <div style="display:flex;">
 <img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/GameCreation3.jpg">
-<img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/GameCreation4.jpg">
 <img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/GameCreation5.jpg">
 </div>
 
@@ -43,4 +42,5 @@ When you play as a normal player your goal is to guess as much cards that match 
 # Game Cards Package creation
 To play the game we need a Game Cards Package that will contain at least 15 words that will became the game cards. There is no strict rules how this words should looks like but it would be nice to make something that is a common for them. The best fun is when the meaning of the words is very close because later users will have to think harder to connect this word together. 
 
+<img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/MainPage.jpg">
 ![Package Creation](https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/PackageCreator.jpg)
