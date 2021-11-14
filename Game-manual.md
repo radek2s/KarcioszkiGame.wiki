@@ -42,5 +42,6 @@ When you play as a normal player your goal is to guess as much cards that match 
 # Game Cards Package creation
 To play the game we need a Game Cards Package that will contain at least 15 words that will became the game cards. There is no strict rules how this words should looks like but it would be nice to make something that is a common for them. The best fun is when the meaning of the words is very close because later users will have to think harder to connect this word together. 
 
-<img src="https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/MainPage.jpg">
+
+![Main page](https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/MainPage.jpg)
 ![Package Creation](https://raw.githubusercontent.com/radek2s/KarcioszkiGame/develop/docs/images/PackageCreator.jpg)
