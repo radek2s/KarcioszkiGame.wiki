@@ -20,5 +20,5 @@ To start the game you will need one computer with installed Java Runtime Environ
 For the new players that has not played the original "Codenames" game the game rules how to play was described [here](https://github.com/radek2s/KarcioszkiGame/wiki/Game-manual).
 
 ## Troubles
-Have you fond a bug? Something is not working? Open a [new Issue](https://github.com/radek2s/KarcioszkiGame/issues) on this project site to let us know what we have to improve.
+Have you found a bug? Something is not working? Open a [new Issue](https://github.com/radek2s/KarcioszkiGame/issues) on this project site to let us know what we have to improve.
 
