@@ -12,8 +12,8 @@ To start the game you will need one computer with installed Java Runtime Environ
 - Find the IP address of your machine (`ipconfig` command on Windows command-line, `ip addr` on Linux terminal)
 - Open the browser in your mobile device that is connected to this local network
 - Type the server address and select your language version (example ip addresses):
-  - `192.168.1.11/en-US` to play in English
-  - `192.168.1.11/pl` to open the user interface in Polish version
+  - `<your IP address>:8080/en-US` to play in English
+  - `<your IP address>:8080/pl` to open the user interface in Polish version
 - Create your username and start the game!
 
 ## Game Rules
